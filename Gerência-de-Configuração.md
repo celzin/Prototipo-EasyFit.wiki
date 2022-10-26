@@ -1,6 +1,6 @@
 # Gerência de Configuração
 
-## → A fim de aplicar as atividades da **CGS** em nosso projeto seguiremos a seguinte ideia:
+→ A fim de aplicar as atividades da **CGS** em nosso projeto seguiremos a seguinte ideia:
 
 ### 1️⃣   **Preliminares**
 
