@@ -1,4 +1,4 @@
-# Bem-vindo ao Wiki Prototipo-EasyFit!
+# Bem-vindo à Wiki Prototipo-EasyFit!
 
 <p>
 
