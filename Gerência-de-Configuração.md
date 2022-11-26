@@ -11,7 +11,7 @@
 
 ### 2️⃣   **Identificação**
 
-- A fim de melhor registrar, avaliar e agrupar as mudanças que irão aparecer ao longo do desenvolvimento do projeto utilizaremos a ferramenta do **GitHub**. Dessa forma, a plataforma servirá como repositório de arquivos e do planejamento do projeto de acordo organizadas de acordo com sua prioridade.
+- A fim de melhor registrar, avaliar e agrupar as mudanças que irão aparecer ao longo do desenvolvimento do projeto utilizaremos a ferramenta do **GitHub**. Dessa forma, a plataforma servirá como repositório de arquivos e do planejamento do projeto, organizadas de acordo com sua prioridade.
 
 ### 3️⃣   **Controle de mudanças**
 
